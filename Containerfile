@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15-pkg
+ARG BASE_VERSION=15.1-pkg
 FROM ghcr.io/daemonless/base-core:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
