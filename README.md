@@ -17,22 +17,6 @@ Playwright (Chromium) on FreeBSD. Use as a base image for running browser tests.
 | **Source** | [https://github.com/microsoft/playwright](https://github.com/microsoft/playwright) |
 | **Website** | [https://playwright.dev/](https://playwright.dev/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
-## Deployment
-
-### Podman CLI
-
-```bash
-podman run --rm \
-  ghcr.io/daemonless/playwright:latest
-```
-
-Save as `run.sh`, then run `sh run.sh`.
-
 This image is intended as a **base image** for running browser automation scripts, not as a long-running service.
 
 Write a script using `playwright-core` and run it with `podman run --rm`:
@@ -133,7 +117,7 @@ The `playwright-core` npm package is patched at build time to register `freebsd-
 
 ```sh
 git clone https://github.com/daemonless/playwright
-pkg install node22 npm-node22 chromium ffmpeg
+pkg install node24 npm-node24 chromium ffmpeg
 npm install -g playwright-core
 sh playwright/root/build/patch-playwright.sh
 doas sh playwright/root/build/setup-ms-playwright.sh
@@ -148,10 +132,25 @@ export PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
 export NODE_PATH=$(npm root -g)
 ```
 
+## Deployment
+
+### Podman CLI
+
+```bash
+podman run --rm \
+  ghcr.io/daemonless/playwright:latest
+```
+
+Save as `run.sh`, then run `sh run.sh`.
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
-**Base:** FreeBSD 15
+**Base:** FreeBSD 15.1
 
 ---
 
