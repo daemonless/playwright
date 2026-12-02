@@ -113,7 +113,7 @@ x-daemonless:
 
     ```sh
     git clone https://github.com/daemonless/playwright
-    pkg install node22 npm-node22 chromium ffmpeg
+    pkg install node24 npm-node24 chromium ffmpeg
     npm install -g playwright-core
     sh playwright/root/build/patch-playwright.sh
     doas sh playwright/root/build/setup-ms-playwright.sh
