@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T10:41:04Z",
+  "generated": "2026-12-12T11:45:01Z",
   "image": "playwright",
   "tags": {
     "latest": {
-      "app_version": "1.65.2",
+      "app_version": "1.66.0",
       "arch": "amd64",
-      "generated": "2026-12-02T10:39:01Z",
+      "generated": "2026-12-12T11:42:02Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -84,7 +84,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -203,7 +203,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -224,7 +224,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -367,7 +367,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -531,7 +531,7 @@
               "MIT"
             ],
             "name": "fontconfig",
-            "version": "2.18.3_1,1"
+            "version": "2.18.4,1"
           },
           {
             "licenses": [
@@ -591,6 +591,17 @@
             ],
             "name": "glib",
             "version": "2.88.3_1,2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE",
+              "MIT",
+              "APACHE20",
+              "BSD3CLAUSE",
+              "GPLv3+"
+            ],
+            "name": "glslang",
+            "version": "16.7.0"
           },
           {
             "licenses": [
@@ -678,14 +689,14 @@
               "MIT"
             ],
             "name": "harfbuzz",
-            "version": "15.0.0_1"
+            "version": "15.2.0_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "harfbuzz-icu",
-            "version": "15.0.0"
+            "version": "15.2.0"
           },
           {
             "licenses": [
@@ -768,7 +779,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -1108,7 +1119,7 @@
               "GPLv2"
             ],
             "name": "libgpg-error",
-            "version": "1.61_1"
+            "version": "1.62"
           },
           {
             "licenses": [
@@ -1311,7 +1322,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -1478,14 +1489,14 @@
               "LGPL21"
             ],
             "name": "mpg123",
-            "version": "1.33.7_1"
+            "version": "1.34.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "nbytes",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1500,7 +1511,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.23.0"
           },
           {
             "licenses": [
@@ -1556,14 +1567,14 @@
               "MPL20"
             ],
             "name": "nss",
-            "version": "3.134_1"
+            "version": "3.135"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1635,7 +1646,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pciids",
-            "version": "20261115"
+            "version": "20261130"
           },
           {
             "licenses": [
@@ -1743,7 +1754,7 @@
               "LGPL21"
             ],
             "name": "py312-pygobject",
-            "version": "3.58.0"
+            "version": "3.58.1"
           },
           {
             "licenses": [
@@ -1757,7 +1768,7 @@
               "LGPL21"
             ],
             "name": "pygobject-common",
-            "version": "3.58.0"
+            "version": "3.58.1"
           },
           {
             "licenses": [
@@ -1785,7 +1796,7 @@
               "APACHE20"
             ],
             "name": "shaderc",
-            "version": "2026.4_1"
+            "version": "2026.4_2"
           },
           {
             "licenses": [
@@ -1836,7 +1847,7 @@
               "NCSA"
             ],
             "name": "spirv-llvm-translator-llvm19",
-            "version": "19.1.24"
+            "version": "19.1.25"
           },
           {
             "licenses": [
@@ -1866,7 +1877,7 @@
               "BSD3CLAUSE"
             ],
             "name": "svt-av1",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -1894,7 +1905,7 @@
               "APACHE20"
             ],
             "name": "vulkan-loader",
-            "version": "1.4.368"
+            "version": "1.4.369"
           },
           {
             "licenses": [
@@ -1972,7 +1983,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0"
           }
         ],
         "go": [],
@@ -1986,7 +1997,7 @@
           {
             "name": "playwright-core",
             "purl": "",
-            "version": "1.65.2"
+            "version": "1.66.0"
           }
         ],
         "php": [],
@@ -1994,7 +2005,7 @@
           {
             "name": "PyGObject",
             "purl": "",
-            "version": "3.58.0"
+            "version": "3.58.1"
           },
           {
             "name": "example",
@@ -2028,7 +2039,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 273,
+        "freebsd": 274,
         "go": 0,
         "java": 0,
         "node": 2,
@@ -2036,7 +2047,7 @@
         "python": 6,
         "ruby": 0,
         "rust": 0,
-        "total": 281
+        "total": 282
       }
     }
   }
