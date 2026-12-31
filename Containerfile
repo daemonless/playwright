@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1-pkg
+ARG BASE_VERSION=15-pkg
 FROM ghcr.io/daemonless/base-core:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
@@ -21,7 +21,7 @@ LABEL org.opencontainers.image.title="Playwright" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Utilities" \
+      io.daemonless.category="DevOps" \
       io.daemonless.arch="${FREEBSD_ARCH}" \
       io.daemonless.pkg-source="upstream" \
       io.daemonless.upstream-url="${UPSTREAM_URL}" \
@@ -29,11 +29,12 @@ LABEL org.opencontainers.image.title="Playwright" \
 
 # Install runtime packages (fall back to daemonless/build-tools screenshot bundle
 # if www/chromium is temporarily absent from FreeBSD's latest pkg repo)
-RUN pkg update && \
+RUN --mount=type=secret,id=github_token \
+    pkg update && \
     if ! pkg rquery '%n' chromium | grep -qx chromium; then \
         echo "chromium missing from FreeBSD repo; falling back to daemonless/build-tools"; \
-        BT_URL=$(fetch -qo - https://api.github.com/repos/daemonless/build-tools/releases/latest | \
-            jq -r '.assets[] | select(.name | test("^freebsd-15\\.1-screenshot-.*\\.tar\\.gz$")) | .browser_download_url' | head -n 1) && \
+        BT_URL=$(daemonless fetch --jq '.assets[] | select(.name | test("^freebsd-15(\\.[0-9]+)?-screenshot-.*\\.tar\\.gz$")) | .browser_download_url' \
+            https://api.github.com/repos/daemonless/build-tools/releases/latest | head -n 1) && \
         test -n "${BT_URL}" && \
         mkdir -p /tmp/bt /usr/local/etc/pkg/repos && \
         fetch -qo - "${BT_URL}" | tar -xzf - -C /tmp/bt && \

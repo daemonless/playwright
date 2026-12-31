@@ -3,7 +3,7 @@ name: playwright
 x-daemonless:
   title: "Playwright"
   icon: ":material-web:"
-  category: "Utilities"
+  category: "DevOps"
   description: "Playwright (Chromium) on FreeBSD. Use as a base image for running browser tests."
   upstream_url: "https://github.com/microsoft/playwright"
   web_url: "https://playwright.dev/"
