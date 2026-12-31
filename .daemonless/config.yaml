@@ -9,7 +9,7 @@ build:
       containerfile: Containerfile
       default: true
       args:
-        BASE_VERSION: "15.1-pkg-latest"
+        BASE_VERSION: "15-pkg-latest"
 
 cit:
   mode: shell
